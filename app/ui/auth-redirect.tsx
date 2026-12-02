@@ -18,7 +18,7 @@ export function isVainamAuthenticated(): boolean {
 }
 
 /** Handles authentication-based route redirection for protected pages and root. */
-export default function AuthRedirect() {
+export default function AuthRedirect(): null {
   const pathname = usePathname();
   const router = useRouter();
 
