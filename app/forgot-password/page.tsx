@@ -7,7 +7,7 @@ export default function ForgotPasswordPage() {
         Reset your password
       </h1>
       <p className="mt-3 text-[14px] leading-6 text-stone-500">
-        Enter your email and Vainam will send reset instructions when authentication is connected.
+        Enter your email and Väinäm will send reset instructions when authentication is connected.
       </p>
       <div className="mt-6 flex flex-col gap-3">
         <input
